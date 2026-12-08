@@ -1,0 +1,25 @@
+# Local build outputs and editor state
+/build/
+/.vscode/
+/.repo_meta/
+/cmake-build-*/
+*.elf
+*.map
+*.hex
+*.bin
+!Tools/F103Algo/f103_algo.bin
+*.o
+*.d
+*.gcda
+*.gcno
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+__pycache__/
+*.pyc
